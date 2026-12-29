@@ -1,4 +1,4 @@
-# Кадр 1.0.4 beta
+# Кадр 1.0.5 beta
 
 Снимайте экран, окно или область, записывайте видео с системным звуком и собирайте короткие клипы. Снимки сохраняются в папке и сразу копируются в буфер обмена.
 
@@ -6,11 +6,11 @@
 
 | Система | Пакет |
 |---|---|
-| Windows 10 и 11 x64 | [ZIP с программой](https://github.com/nikivle/kadr/releases/download/v1.0.4-beta/Kadr-Windows-x64.zip) |
-| Debian и Ubuntu | [Пакет DEB](https://github.com/nikivle/kadr/releases/download/v1.0.4-beta/kadr-capture_1.0.4-1_all.deb) |
-| CachyOS | [Пакет для pacman](https://github.com/nikivle/kadr/releases/download/v1.0.4-beta/kadr-capture-1.0.4-1-any.pkg.tar.gz) |
+| Windows 10 и 11 x64 | [ZIP с программой](https://github.com/nikivle/kadr/releases/download/v1.0.5-beta/Kadr-Windows-x64.zip) |
+| Debian и Ubuntu | [Пакет DEB](https://github.com/nikivle/kadr/releases/download/v1.0.5-beta/kadr-capture_1.0.5-1_all.deb) |
+| CachyOS | [Пакет для pacman](https://github.com/nikivle/kadr/releases/download/v1.0.5-beta/kadr-capture-1.0.5-1-any.pkg.tar.gz) |
 
-[Контрольные суммы SHA-256](https://github.com/nikivle/kadr/releases/download/v1.0.4-beta/SHA256SUMS) · [Все версии](https://github.com/nikivle/kadr/releases)
+[Контрольные суммы SHA-256](https://github.com/nikivle/kadr/releases/download/v1.0.5-beta/SHA256SUMS) · [Все версии](https://github.com/nikivle/kadr/releases)
 
 ## Как найти момент в длинной записи
 
@@ -30,9 +30,7 @@
 
 ## Что изменилось
 
-- Windows использует временные метки аудиоустройства и обрабатывает последние звуковые пакеты при остановке записи.
-- В X11 и при записи через портал Wayland «Кадр» учитывает разное время запуска звука и изображения. В Sway для захвата используется wf-recorder.
-- Изменения действуют для новых записей. Архив Windows содержит приложение, компоненты, инструкции и лицензии.
+В выпуске 1.0.5 добавлена лицензия MIT для «Кадра». В каждом пакете есть её полный текст. Программа и её зависимости остались такими же, как в 1.0.4.
 
 ## Установка и обновление
 
@@ -41,8 +39,8 @@
 | Система | Действие |
 |---|---|
 | Windows 10 22H2 или 11 x64 | Распакуйте Kadr-Windows-x64.zip целиком и запустите Kadr.exe. Требуется .NET Framework 4.8. |
-| Debian и Ubuntu | `sudo apt install ./kadr-capture_1.0.4-1_all.deb` |
-| CachyOS | `sudo pacman -U ./kadr-capture-1.0.4-1-any.pkg.tar.gz` |
+| Debian и Ubuntu | `sudo apt install ./kadr-capture_1.0.5-1_all.deb` |
+| CachyOS | `sudo pacman -U ./kadr-capture-1.0.5-1-any.pkg.tar.gz` |
 
 В Linux запускайте «Кадр» из меню или командой `kadr` от обычного пользователя. Для записи в GNOME и KDE на Wayland разрешите захват в системном диалоге. В Windows возможны ограничения захвата игр в эксклюзивном полноэкранном режиме.
 
@@ -50,7 +48,14 @@
 
 Закройте программу. В Windows верните предыдущую папку приложения. В Linux установите сохранённый пакет предыдущей версии с помощью apt или pacman. При необходимости восстановите копию настроек. В Windows настройки находятся в `%LOCALAPPDATA%\KadrCapture\settings.xml`, в Linux по умолчанию в `~/.config/kadr/options.json`.
 
+## Лицензия
+
+«Кадр» распространяется по лицензии [MIT](https://github.com/nikivle/kadr/blob/main/LICENSE). Copyright (c) 2026 nikivle. При распространении копий программы или её существенных частей сохраняйте уведомление об авторских правах и текст лицензии.
+
+В архиве Windows откройте `Kadr/LICENSE`. В Debian и Ubuntu текст находится в `/usr/share/doc/kadr-capture/copyright`, в CachyOS — в `/usr/share/licenses/kadr-capture/LICENSE`.
 
 ## Компоненты
+
+Для сторонних компонентов действуют их собственные лицензии.
 
 Архив Windows включает [NAudio 1.10.0](https://www.nuget.org/packages/NAudio/1.10.0) и [FFmpeg и FFprobe от Gyan](https://www.gyan.dev/ffmpeg/builds/) версии 2026-12-28-git-d65878e7c9-essentials. [Исходный код FFmpeg](https://github.com/FFmpeg/FFmpeg/tree/d65878e7c9). Тексты лицензий находятся в папке `bin`. В Linux зависимости устанавливаются из репозиториев системы.
